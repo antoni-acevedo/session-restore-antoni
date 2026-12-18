@@ -1,0 +1,6 @@
+{
+    "uuid": "session-restore@antoni",
+    "name": "Restaurar ventanas y escritorios",
+    "description": "Reabre aplicaciones y devuelve sus ventanas a sus escritorios al iniciar sesión.",
+    "cinnamon-version": ["6.8"]
+}
